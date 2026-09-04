@@ -1,0 +1,30 @@
+PHACT - Physics-Anchored Certification
+Copyright 2026 Heysuvi Labs, LLC
+
+This product includes software developed at Heysuvi Labs, LLC.
+
+The software in this repository (the physics engines, structural contracts,
+calibration tests, demonstration, and table-regeneration scripts) is licensed
+under the Apache License, Version 2.0 (see LICENSE).
+
+The archived experimental data under results/ and
+patterns_v2/experiments/results/, together with the documentation, is licensed
+under the Creative Commons Attribution 4.0 International License (CC BY 4.0);
+see LICENSE-DATA.
+
+Patent notice
+-------------
+The Physics-Anchored Certification (PHACT) method is the subject of patent
+applications owned by Nakul Vyas, who is the sole named inventor:
+
+- Irish application S2026/0281 (provisional application PTIE20260000000392),
+  "Computer-Implemented Method and System for Physical Impossibility Detection
+  and Outcome-Contract Enforcement in a Language-Model Design Agent"; and
+- Irish application S2026/0262, "Causal Agentic Framework (CAF): A
+  Computer-Implemented System for Causally-Guided,
+  Symbolic-Physics-Constrained Iterative Design by a Large Language Model
+  Agent."
+
+The code remains licensed under the Apache License, Version 2.0, including the
+patent terms in Section 3. This notice does not expand or restrict those license
+terms.
